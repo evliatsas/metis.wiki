@@ -1,5 +1,5 @@
 ### GetSites (returns a complete list of guarded sites DTO)
-* **uri /api/sites**
+* **uri GET /api/sites**
 * return
 ```json
 [
@@ -36,22 +36,22 @@
 ]
 ```
 ### StartSiteGuard (starts guarding the site with the specific id)
-* **uri /api/sites/{id}/start**
+* **uri GET /api/sites/{id}/start**
 * return Ok 200
 * return bad request 400 _"Το Site που ζητήσατε δεν παρακολουθείται."_
 ### StopSiteGuard (stops guarding the site with the specific id)
-* **uri /api/sites/{id}/stop**
+* **uri GET /api/sites/{id}/stop**
 * return Ok 200
 * return bad request 400 _"Το Site που ζητήσατε δεν παρακολουθείται."_
 ### RefreshSiteGuard (refreshes the site page images, resets the status to Ok and restarts the site guard)
-* **uri /api/sites/{id}/refresh**
+* **uri GET /api/sites/{id}/refresh**
 * return Ok 200
 * return bad request 400 _"Το Site που ζητήσατε δεν παρακολουθείται."_
 ### StartSiteMaintenance (stops guarding the site with the specific id and sets its status to Maintenance)
-* **uri /api/sites/{id}/maintenance/start**
+* **uri GET /api/sites/{id}/maintenance/start**
 * return Ok 200
 * return bad request 400 _"Το Site που ζητήσατε δεν παρακολουθείται."_
 ### StopSiteMaintenance (refreshes the site page images, sets the status from to Maintenance to Ok and starts the site guard)
-* **uri /api/sites/{id}/maintenance/stop**
+* **uri GET /api/sites/{id}/maintenance/stop**
 * return Ok 200
 * return bad request 400 _"Το Site που ζητήσατε δεν παρακολουθείται."_
