@@ -1,9 +1,15 @@
 ### Token
 * **POST /api/token**
-* Body
+* body
 ```json
 {
   "username": "admin",
   "password":  "my_password"
+}
+```
+* return 
+```json
+{
+  "token": "your JWT encoded access token as a string"
 }
 ```
