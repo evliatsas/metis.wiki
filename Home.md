@@ -1,4 +1,4 @@
 Welcome to the metis wiki!
 
 Table of Contents
-* API Endpoints
+* [API Endpoints](https://github.com/evliatsas/metis/wiki/API-Endpoints)
