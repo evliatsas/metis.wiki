@@ -38,20 +38,45 @@
 ### StartSiteGuard (starts guarding the site with the specific id)
 * **GET /api/sites/{id}/start**
 * return Ok 200
-* return bad request 400 _"Το Site που ζητήσατε δεν παρακολουθείται."_
+* return bad request 400
+```json
+{
+  "Message": "Το Site {id} που ζητήσατε δεν παρακολουθείται."
+}
+```
 ### StopSiteGuard (stops guarding the site with the specific id)
 * **GET /api/sites/{id}/stop**
 * return Ok 200
-* return bad request 400 _"Το Site που ζητήσατε δεν παρακολουθείται."_
+* return bad request 400
+```json
+{
+  "Message": "Το Site {id} που ζητήσατε δεν παρακολουθείται."
+}
+```
 ### RefreshSiteGuard (refreshes the site page images, resets the status to Ok and restarts the site guard)
 * **GET /api/sites/{id}/refresh**
 * return Ok 200
-* return bad request 400 _"Το Site που ζητήσατε δεν παρακολουθείται."_
+* return bad request 400
+```json
+{
+  "Message": "Το Site {id} που ζητήσατε δεν παρακολουθείται."
+}
+```
 ### StartSiteMaintenance (stops guarding the site with the specific id and sets its status to Maintenance)
 * **GET /api/sites/{id}/maintenance/start**
 * return Ok 200
-* return bad request 400 _"Το Site που ζητήσατε δεν παρακολουθείται."_
+* return bad request 400
+```json
+{
+  "Message": "Το Site {id} που ζητήσατε δεν παρακολουθείται."
+}
+```
 ### StopSiteMaintenance (refreshes the site page images, sets the status from to Maintenance to Ok and starts the site guard)
 * **GET /api/sites/{id}/maintenance/stop**
 * return Ok 200
-* return bad request 400 _"Το Site που ζητήσατε δεν παρακολουθείται."_
+* return bad request 400
+```json
+{
+  "Message": "Το Site {id} που ζητήσατε δεν παρακολουθείται."
+}
+```
