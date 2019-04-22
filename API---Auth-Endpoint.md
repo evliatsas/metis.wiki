@@ -14,4 +14,9 @@
 }
 ```
 token claims userid, username, title, email
-* return Unauthorized 401 _"Λάθος username ή password"_
+* return Unauthorized 401
+```json
+{
+  "Message": "Λάθος username ή password"
+}
+```
